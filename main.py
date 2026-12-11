@@ -13,9 +13,9 @@ DROPS_PER_ML = 20
 # Concentrate measured in drops of ready dilutions a home blender
 # can buy from an online perfumery supplier.
 CONCENTRATE_DROPS = {
-    "ethyl maltol 10%": 8,
+    "ambroxan 10%": 8,
     "Iso E Super": 8,
-    "ambroxan 10%": 6,
+    "ethyl maltol 10%": 6,
     "jasmine 10%": 4,
     "saffron 10%": 4,
     "cedarwood": 4,
@@ -42,10 +42,9 @@ NOTE_ROLES = {
 }
 
 SAFETY_NOTES = [
-    "Patch-test 24h",
-    "flammable",
+    "Patch-test a full day",
+    "flammable, never neat",
     "avoid eyes/broken skin",
-    "never neat",
 ]
 
 TOTAL_DROPS = sum(CONCENTRATE_DROPS.values())
@@ -56,31 +55,31 @@ ALCOHOL_ML = TOTAL_ML - CONCENTRATE_ML
 
 def build_entry():
     opening = (
-        "BR540-style 10ml spray, 20%, five steps. Step 1, shop: "
-        "buy at an online perfumery supplier: 10% dilutions, "
-        "Iso E Super, cedarwood, fir balsam 20%, ambrinol 1%, "
+        "BR540-style 10ml spray, 20%, 5 steps. Step 1, shop: "
+        "perfumery supplier online: 10% dilutions, Iso E "
+        "Super, cedarwood, fir balsam 20%, ambrinol 1%, "
         "oakmoss 1%, perfumer alcohol, atomiser, pipettes."
     )
     formula = (
-        "Step 2, count drops (20=1ml): ethyl maltol 10% 8 "
-        "(sugar-cane sweetness), Iso E Super 8 (amberwood "
-        "glow), ambroxan 10% 6, jasmine 10% 4, saffron 10% 4 "
-        "(dry leathery spark), cedarwood 4, fir balsam 20% 3 "
-        "(resin anchor vs syrup), ambrinol 1% 2 (ambergris "
-        "trace), oakmoss 1% 1 only. Total 40 drops=2ml + 8ml "
-        "alcohol = 10ml at 20%."
+        "Step 2, drops (20=1ml): ambroxan 10% 8, Iso E Super "
+        "8 (warm amberwood), ethyl maltol 10% 6 (toasted "
+        "sugar), jasmine 10% 4, saffron 10% 4 (dry leathery "
+        "spark), cedarwood 4, fir balsam 20% 3 (resin anchor "
+        "vs syrup), ambrinol 1% 2 (ambergris trace), oakmoss "
+        "1% 1. 40 drops=2ml + 8ml alcohol = 10ml at 20%."
     )
     method = (
-        "Step 3, base: dissolve ethyl maltol+ambroxan in 2ml "
+        "Step 3, base: dissolve maltol+ambroxan in 2ml "
         "alcohol, add Iso E, cedar, fir, ambrinol, oakmoss; "
         "rest dark 3 days. Step 4: add jasmine+saffron, top "
-        "up; macerate dark 3 weeks, shake daily week 1."
+        "up; macerate dark 3 weeks, shake mornings, week one."
     )
     finish = (
-        "Step 5: blotter days 7/14/21; ready when saffron "
+        "Step 5: test strips days 7/14/21; ready when saffron "
         "turns soft and leathery over sweet wood. Cloudy? "
-        "Chill 30 min, filter via coffee paper. Wear 2 sprays; "
-        "store cool/dark/upright, labelled with date. "
+        "Chill 30 min, filter via paper. Too sweet? Remake "
+        "15%: 1.5ml + 8.5ml alcohol. Wear 2 sprays; store "
+        "cool/dark/upright, dated. "
         + "; ".join(SAFETY_NOTES)
         + "."
     )
